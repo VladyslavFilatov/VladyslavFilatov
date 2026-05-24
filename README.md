@@ -1,44 +1,41 @@
 # Vladyslav Filatov
 
-**Senior Front-End Engineer (Mobile & Web) | React Native & React**
+**Senior Mobile & Web Engineer | React Native & React Architect**
 
-Front-End Engineer focused on building production mobile and web applications, with strong experience in real-world integrations and scalable front-end architecture.
+Product-minded engineer focused on architecting high-performance mobile and web ecosystems, integrating enterprise-grade infrastructures, and pioneering AI-augmented engineering workflows to accelerate product delivery.
 
-I design and build user-facing systems that interact with authentication platforms, payment providers, and third-party SDKs. My experience includes mobile–web communication flows, push notification systems, secure authentication, and production deployment environments. I regularly collaborate with backend engineers, designers, and product teams to deliver reliable, maintainable solutions in production environments.
+I design and build resilient, type-safe user-facing systems that interface with complex authentication platforms, multi-currency transaction gateways, and hardware-to-software POS communications. My expertise spans secure bi-directional WebView bridges, lifecycle-resilient push notification architectures, and secure federated identity flows (OAuth 2.0 / OIDC). 
 
-Experienced working across the full feature lifecycle — from architecture discussions and technical decisions to implementation, integration, and delivery in collaborative Agile teams.
+By leveraging advanced agentic development workflows, I focus on cutting down prototyping and setup times by up to 5x while maintaining strict architectural control, clean code standards, and robust security compliance.
 
 ---
 
-## Core Engineering Areas
+## Core Engineering & Architecture Areas
 
-### Front-End Development
+### Front-End & Mobile Systems
 React Native • React • TypeScript • JavaScript
 
-### Integrations & Platforms
-Payment SDKs • Authentication • API Integrations • WebView Bridges
+### Enterprise Integrations & Security
+Contactless Payment Architectures • Transaction Gateways • Federated Identity & Auth (OAuth 2.0 / OIDC) • Custom Bi-directional WebView Bridges • Lifecycle-Resilient Push Notifications (FCM)
 
-### Backend Collaboration
-Express Middleware • REST APIs • API Design Collaboration
+### AI & Next-Gen Engineering
+Agentic Workflows • Multi-Agent Orchestration • Context & Skill Injection • Prompt Engineering • Developer Experience (DX) Optimization
 
-### Cloud & Services
-Firebase • Azure AD • Push Notifications (FCM)
-
-### Dev & Delivery
-Docker • Production Deployments • CI-ready environments
+### Backend & DevOps Collaboration
+Express.js Middleware • RESTful API Design • Docker Containerization • Cloud Deployment Workflows (GCP/Firebase)
 
 ---
 
-## What I Work On
+## What I Focus On
 
-- Production mobile applications (React Native)
-- Scalable web platforms (React)
-- Payment and authentication integrations
-- SDK integrations and device capabilities
-- Mobile ↔ Web communication architectures
+- **Production Mobile Architecture:** Designing scalable, native-aligned React Native platforms from scratch and migrating legacy codebases.
+- **Enterprise Fintech Integrations:** Building secure, compliant payment flows and native terminal SDK communication protocols.
+- **Next-Gen Engineering Velocity:** Orchestrating advanced AI tools and custom modular boilerplates to optimize time-to-market.
+- **Mobile ↔ Web Sync:** Engineering high-reliability communication layers between web interfaces and native environments.
+
+---
 
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-00BCF9?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/vladyslav-filatov-71671619a/)
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://vladyslav-filatov.com)
-
