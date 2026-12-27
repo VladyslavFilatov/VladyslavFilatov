@@ -1,54 +1,37 @@
 # Vladyslav Filatov
 
-**Senior Mobile & Frontend Engineer | React Native & React Architect**  
-*React Native & React Architect • Express.js BFF Middleware • Multi-Rail Fintech (10+ Methods) • Multi-Agent AI Orchestration*
+**Senior Mobile & Frontend Engineer** · Lisbon, Portugal  
+`React Native (Expo CNG)` · `React` · `TypeScript` · `Fintech & Payments` · `AI Engineering Workflows`
+
+4 years building iOS, Android, and web fintech applications for global clients. Most of my commercial work sits under NDA, focused on React Native release pipelines, multi-rail payment flows, mobile/web authentication, and Express.js BFF middleware.
 
 ---
 
-### Executive Profile
-Product-minded Senior Mobile & Frontend Engineer and React Native/React Architect with deep specialization in mission-critical fintech ecosystems, multi-rail payment architectures, and hardened API middleware security.
+### What I Work On
 
-I take full technical ownership of cross-platform ecosystems — from greenfield React Native (iOS & Android) and scalable React platforms to hardened Express.js BFF middleware, payment gateway integrations, enterprise identity, and automated build pipelines.
-
-By pioneering **Self-Healing Agentic Workflows** and deterministic multi-agent orchestration, I accelerate product delivery velocity by **5x** while strictly enforcing clean component composition, zero-defect TypeScript compilation, and enterprise security compliance.
-
----
-
-### Core Architecture & Technical Domains
-
-#### 📱 Mobile & Web Engineering
-- **React Native & Expo CNG:** Continuous Native Generation, custom Expo Config Plugins, automated native payment SDK injections, and build pipeline automation.
-- **Web Platforms:** React, TypeScript, Vite, Pure Component Composition, i18n Localization, Core Web Vitals, and responsive luxury UI design.
-- **State Management:** Zustand, Redux Toolkit, React Context API (unidirectional data flow, zero redundant re-renders).
-- **Native Android & Hardware:** Standalone Native Android applications for unattended terminals, low-level MDB (Multi-Drop Bus) communication protocols.
-- **Cross-Platform Bridge:** Resilient, bi-directional WebView-to-Native bridges with zero data loss.
-
-#### 💳 Multi-Rail Fintech & Payments (10+ Methods)
-- **Payment SDKs & Gateways:** Stripe SDK (PaymentSheet, Subscriptions, Webhooks), Cybersource, Verifone, Wizzit (SoftPOS), and SIBS SDKs.
-- **Wallets & Instant Rails:** Apple Pay, Google Pay, MB WAY Push, Bizum, Pix, Multibanco (MB Referência), Link2Pay.
-- **Open Banking & Call-in-App:** Pay by Bank (A2A), crypto gateways, and lifecycle-resilient Push Notification (FCM) engines handling silent background SSO credential validation to trigger native payment SDKs.
-
-#### 🛡️ Backend, API Middleware & Security
-- **Express.js BFF Architecture:** Hardened Backend-for-Frontend middleware with Helmet (CSP/HSTS), CSRF token defense, checkout rate-limiting, and OpenAPI/Swagger contract synchronization.
-- **Enterprise Identity & Auth:** Azure AD B2C SSO, Firebase Auth, OAuth 2.0 / OIDC, custom Bearer token refresh lifecycles, and biometric authentication.
-- **DevOps & Cloud:** Docker containerization, Google Cloud IAM, Firebase, and CI/CD automation.
-
-#### 🤖 Self-Healing Agentic Workflows (5x Velocity)
-Orchestrating deterministic 4-stage multi-agent pipelines to eliminate boilerplate and enforce automated quality gates:
-1. **Stage 1 — Builder Agents:** Architectural pre-flight scan & modular TypeScript component authoring.
-2. **Stage 2 — Code Quality Agent:** Strict adherence to linting, security headers, and zero hardcoded strings.
-3. **Stage 3 — Autonomous UI QA:** Real-browser inspection catching layout shifts (CLS = 0), overflow, and UX regressions.
-4. **Stage 4 — Verification Gate:** Terminal verification gate (`tsc --noEmit`, build, lint) guaranteeing zero-defect production releases.
+- **Mobile & Release Workflows:** iOS and Android apps in React Native and TypeScript, Expo CNG migrations with Config Plugins for reproducible native SDK builds, Xcode and Android build preparation, and App Store / Google Play release workflows.
+- **Global Fintech Payments (Mobile & Web):** 10+ global payment methods across mobile and web, covering payments, refunds, pre-authorizations (auth & capture), push-triggered Call-in-App/Web flows, and WebView-to-native handoffs.
+- **Web Platforms, Auth & API Security:** React, TypeScript, and Vite applications (Zustand, Redux Toolkit, i18n), four mobile/web authentication flows (Azure AD B2C, Firebase Auth, custom token auth, Google/Apple login), Express.js BFF middleware (Helmet CSP/HSTS, CSRF, rate-limiting, OpenAPI), and Docker/Google Cloud Run deploys.
+- **Cross-Domain Delivery:** Stepping outside frontend scope when teams hit blockers, including a Node.js/MySQL backend (with a security audit) for a multi-platform client product and a Native Android MDB terminal starter template around legacy React Native 0.58 limits.
 
 ---
 
-### Tech Stack
+### How I Work
 
-Mobile: React Native • Expo CNG • TypeScript • Android (MDB) • iOS • Fastlane Frontend: React • Vite • TypeScript • Zustand • Redux Toolkit • HTML5/CSS3 • Tailwind Backend: Node.js • Express.js (BFF) • Helmet • CSRF • Rate-Limit • REST • OpenAPI Fintech: Stripe SDK • Cybersource • Verifone • Wizzit (SoftPOS) • SIBS • MB WAY • Apple Pay Security: Azure AD B2C • Firebase Auth • OAuth 2.0 • Bearer Tokens • Biometrics AI & Tooling:Multi-Agent Orchestration • MCP Tools • Chrome DevTools • Docker • Git
+1. **Contracts & Strict Typing:** Lock REST/OpenAPI schemas and strict TypeScript boundaries across mobile, web, and BFF before building feature UI.
+2. **Security & Auth Defaults:** Apply Helmet CSP/HSTS, CSRF protection, rate-limiting, scoped token lifecycles, and security checklists on financial and auth flows.
+3. **Multi-Agent AI Workflows:** Pair multi-agent AI workflows (MCP tools) with clear project rules to speed up delivery and cross-stack tasks while owning architecture and reviewing all code manually.
+4. **Automated Quality Gates:** Run strict TypeScript checks, automated browser and simulator UI verification, and clean iOS/Android build checks before release.
 
 ---
 
-### Connect
+### Core Stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/vladyslav-filatov-71671619a/)
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://vladyslav-filatov.com)
+- **Mobile & Web:** React Native, Expo CNG & Config Plugins, iOS (Xcode) & Android Builds, WebView Bridges, FCM Push, React, TypeScript (Strict Mode), Vite, Zustand, Redux Toolkit, Tailwind CSS, i18n
+- **Fintech & Payments:** Stripe (PaymentSheet, Subscriptions), Apple Pay, Google Pay, Cybersource (Visa), Verifone, Wizzit SoftPOS, SIBS, MB WAY, Multibanco, Bizum, Pix, Open Banking, Link2Pay
+- **Auth, APIs & Cloud:** Azure AD B2C, Firebase Auth, Custom Token Auth, Google & Apple Login, OAuth 2.0/OIDC, Express.js BFF (Helmet, CSRF, Rate-Limiting), REST/OpenAPI, Docker, Google Cloud Run, Meta Pixel / CAPI / GTM
+- **Workflows & Quality:** Multi-Agent AI Workflows, MCP Tools, Strict TypeScript Gates, Automated Browser & Simulator UI Verification, Security Checklists, CI/CD Pipelines, Git
+
+---
+
+**Links:** [Portfolio](https://vladyslav-filatov.com) · [LinkedIn](https://www.linkedin.com/in/vladyslav-filatov-71671619a/)
