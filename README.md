@@ -12,7 +12,7 @@
 - **Mobile & Release Workflows:** iOS and Android apps in React Native and TypeScript, Expo CNG migrations with Config Plugins for reproducible native SDK builds, Xcode and Android build preparation, and App Store / Google Play release workflows.
 - **Global Fintech Payments (Mobile & Web):** 10+ global payment methods across mobile and web, covering payments, refunds, pre-authorizations (auth & capture), push-triggered Call-in-App/Web flows, and WebView-to-native handoffs.
 - **Web Platforms, Auth & API Security:** React, TypeScript, and Vite applications (Zustand, Redux Toolkit, i18n), four mobile/web authentication flows (Azure AD B2C, Firebase Auth, custom token auth, Google/Apple login), Express.js BFF middleware (Helmet CSP/HSTS, CSRF, rate-limiting, OpenAPI), and Docker/Google Cloud Run deploys.
-- **Cross-Domain Delivery:** Stepping outside frontend scope when teams hit blockers, including a Node.js/MySQL backend (with a security audit) for a multi-platform client product and a Native Android MDB terminal starter template around legacy React Native 0.58 limits.
+- **Cross-Domain Delivery:** Stepping outside frontend scope when teams hit blockers, including a Node.js/MySQL backend (with a security audit) and built a Native Android MDB terminal starter template to get past legacy React Native limits.
 
 ---
 
